@@ -1,11 +1,15 @@
+// 5단 구구단 출력 프로그램
+// 반복문(for)을 사용하여 5단 구구단을 0부터 8까지 출력합니다.
+
 #include <stdio.h>
 
 int main() {
-    int dan = 5; 
-    int i;
+    int dan = 5;  // 출력할 단 (5단 고정)
+    int i;        // 반복문에서 곱할 수 (인덱스 변수)
 
+    // i가 0부터 8까지 증가하며 5단 구구단을 출력
     for (i = 0; i < 9; i++) {
-        printf("%d * %d = %d\n", dan, i, dan * i)
+        printf("%d * %d = %d\n", dan, i, dan * i)  // 오류: 문장 끝에 세미콜론(;) 누락
     }
 
     return 0;
